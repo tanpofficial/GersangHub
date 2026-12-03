@@ -1,5 +1,8 @@
 
 # 거상허브 (GersangHub)
+**연락**
+https://open.kakao.com/o/sKmgKNZi
+
 
 **더 편리한 거상 다중 클라이언트 이용을 위한 통합 런처**
 
