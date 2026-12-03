@@ -8,7 +8,7 @@
 
 ## 📥 다운로드
 
-**[최신 버전 다운로드](https://github.com/tanpofficial/GersangHub/releases/latest)**
+## 📥 [최신 버전 다운로드](https://github.com/tanpofficial/GersangHub/releases/latest)
 
 위 링크에 접속하여 하단 Assets의 `GergangHub-버전-setup.exe` 파일을 다운로드한 후 설치해 주세요.
 
