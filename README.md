@@ -1,7 +1,10 @@
-
 # 거상허브 (GersangHub)
-**연락**
-https://open.kakao.com/o/sKmgKNZi
+
+> [!IMPORTANT]
+> ### 💬 문의 및 버그 제보
+> 사용 중 발생한 오류나 불편한 점, 기능 건의 사항은 아래 오픈채팅으로 편하게 말씀해 주세요.
+>
+> **[카카오톡 오픈채팅 바로가기](https://open.kakao.com/o/sKmgKNZi)**
 
 
 **더 편리한 거상 다중 클라이언트 이용을 위한 통합 런처**
